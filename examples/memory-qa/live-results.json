@@ -1,0 +1,814 @@
+{
+  "mode": "live",
+  "workspace": "5a4cd453-ab17-452f-9cb1-7e42019126b4",
+  "document": "6801c44a-d929-458f-801a-e543574f5ff5",
+  "structure": {
+    "pages": 1,
+    "pictures": 1,
+    "tables": 1
+  },
+  "thread_id": "9b0612cd-0ae2-4f4a-8bfc-2665bd0b2259",
+  "cases": [
+    {
+      "number": 1,
+      "expected": "CORRECT",
+      "question": "What service identifier is assigned to the North Pier field station?",
+      "allow_web": false,
+      "actual": "CORRECT",
+      "answer": "The service identifier assigned to the North Pier field station is NP-417 [S1]. ",
+      "answer_status": "answered",
+      "web_status": "not_needed",
+      "counts": {
+        "retrieved_chunks": 2,
+        "local_items_used": 1,
+        "web_items_used": 0
+      },
+      "sources": [
+        {
+          "document_id": "6801c44a-d929-458f-801a-e543574f5ff5",
+          "filename": "north-pier.pdf",
+          "chunk_id": "babd91ad-5fd2-5430-9d64-f74b62e40136",
+          "heading_path": [
+            "North Pier field station"
+          ],
+          "workspace_id": "5a4cd453-ab17-452f-9cb1-7e42019126b4",
+          "type": "pdf",
+          "text": "Its service identifier is NP-417.\nSamples are written to the local logger.",
+          "page_numbers": [
+            1
+          ],
+          "page_number": 1,
+          "id": "S1"
+        }
+      ],
+      "scores": [
+        {
+          "chunk_id": "babd91ad-5fd2-5430-9d64-f74b62e40136",
+          "rrf_score": 1.0,
+          "score": 1.0,
+          "reason": "The passage explicitly states that the North Pier field station's service identifier is NP-417, directly answering the question."
+        },
+        {
+          "chunk_id": "aaf397b8-fc4b-5d7d-a9c2-d01eebaf5703",
+          "rrf_score": 0.6666666666666666,
+          "score": 0.0,
+          "reason": "The passage discusses operating settings and an intake schematic for a probe beneath a pier, but it does not provide or assign a service identifier to the North Pier field station."
+        }
+      ],
+      "retrieval": {
+        "branches": {
+          "dense": [
+            "babd91ad-5fd2-5430-9d64-f74b62e40136",
+            "aaf397b8-fc4b-5d7d-a9c2-d01eebaf5703"
+          ],
+          "bm25": [
+            "babd91ad-5fd2-5430-9d64-f74b62e40136",
+            "aaf397b8-fc4b-5d7d-a9c2-d01eebaf5703"
+          ]
+        },
+        "fused": [
+          "babd91ad-5fd2-5430-9d64-f74b62e40136",
+          "aaf397b8-fc4b-5d7d-a9c2-d01eebaf5703"
+        ]
+      }
+    },
+    {
+      "number": 2,
+      "expected": "CORRECT",
+      "question": "How frequently does North Pier take a temperature sample?",
+      "allow_web": false,
+      "actual": "CORRECT",
+      "answer": "I don't know based on the available evidence.",
+      "answer_status": "insufficient_evidence",
+      "web_status": "not_needed",
+      "counts": {
+        "retrieved_chunks": 2,
+        "local_items_used": 2,
+        "web_items_used": 0
+      },
+      "sources": [],
+      "scores": [
+        {
+          "chunk_id": "babd91ad-5fd2-5430-9d64-f74b62e40136",
+          "rrf_score": 1.0,
+          "score": 0.5,
+          "reason": "The passage identifies the North Pier field station and its service identifier NP-417, but does not state how frequently it takes a temperature sample."
+        },
+        {
+          "chunk_id": "aaf397b8-fc4b-5d7d-a9c2-d01eebaf5703",
+          "rrf_score": 0.6666666666666666,
+          "score": 1.0,
+          "reason": "The passage directly states the sampling interval as 9 minutes, which answers how frequently the station takes a sample."
+        }
+      ],
+      "retrieval": {
+        "branches": {
+          "dense": [
+            "babd91ad-5fd2-5430-9d64-f74b62e40136",
+            "aaf397b8-fc4b-5d7d-a9c2-d01eebaf5703"
+          ],
+          "bm25": [
+            "babd91ad-5fd2-5430-9d64-f74b62e40136",
+            "aaf397b8-fc4b-5d7d-a9c2-d01eebaf5703"
+          ]
+        },
+        "fused": [
+          "babd91ad-5fd2-5430-9d64-f74b62e40136",
+          "aaf397b8-fc4b-5d7d-a9c2-d01eebaf5703"
+        ]
+      }
+    },
+    {
+      "number": 3,
+      "expected": "CORRECT",
+      "question": "How long can the North Pier battery reserve last?",
+      "allow_web": false,
+      "actual": "CORRECT",
+      "answer": "The North Pier field station's battery reserve can last 18 hours [S1]. [S1]",
+      "answer_status": "answered",
+      "web_status": "not_needed",
+      "counts": {
+        "retrieved_chunks": 2,
+        "local_items_used": 1,
+        "web_items_used": 0
+      },
+      "sources": [
+        {
+          "document_id": "6801c44a-d929-458f-801a-e543574f5ff5",
+          "filename": "north-pier.pdf",
+          "chunk_id": "aaf397b8-fc4b-5d7d-a9c2-d01eebaf5703",
+          "heading_path": [
+            "Operating settings"
+          ],
+          "workspace_id": "5a4cd453-ab17-452f-9cb1-7e42019126b4",
+          "type": "pdf",
+          "text": "Sampling interval, Documented value = 9 minutes.\nBattery reserve, Documented value = 18 hours.\nSensor immersion depth, Documented value = 2.4 metres.\nCalibration cycle, Documented value = 45 days\nIntake schematic.\nThe probe hangs beneath the outer end of the pier.",
+          "page_numbers": [
+            1
+          ],
+          "page_number": 1,
+          "id": "S1"
+        }
+      ],
+      "scores": [
+        {
+          "chunk_id": "babd91ad-5fd2-5430-9d64-f74b62e40136",
+          "rrf_score": 1.0,
+          "score": 0.2,
+          "reason": "The passage is about the North Pier field station but does not state how long its battery reserve lasts."
+        },
+        {
+          "chunk_id": "aaf397b8-fc4b-5d7d-a9c2-d01eebaf5703",
+          "rrf_score": 0.6666666666666666,
+          "score": 1.0,
+          "reason": "The passage directly states the battery reserve is 18 hours."
+        }
+      ],
+      "retrieval": {
+        "branches": {
+          "dense": [
+            "babd91ad-5fd2-5430-9d64-f74b62e40136",
+            "aaf397b8-fc4b-5d7d-a9c2-d01eebaf5703"
+          ],
+          "bm25": [
+            "babd91ad-5fd2-5430-9d64-f74b62e40136",
+            "aaf397b8-fc4b-5d7d-a9c2-d01eebaf5703"
+          ]
+        },
+        "fused": [
+          "babd91ad-5fd2-5430-9d64-f74b62e40136",
+          "aaf397b8-fc4b-5d7d-a9c2-d01eebaf5703"
+        ]
+      }
+    },
+    {
+      "number": 4,
+      "expected": "CORRECT",
+      "question": "At what depth is its sensor immersed?",
+      "allow_web": false,
+      "actual": "CORRECT",
+      "answer": "I don't know based on the available evidence.",
+      "answer_status": "insufficient_evidence",
+      "web_status": "not_needed",
+      "counts": {
+        "retrieved_chunks": 2,
+        "local_items_used": 2,
+        "web_items_used": 0
+      },
+      "sources": [],
+      "scores": [
+        {
+          "chunk_id": "babd91ad-5fd2-5430-9d64-f74b62e40136",
+          "rrf_score": 1.0,
+          "score": 0.3,
+          "reason": "The passage is about the same North Pier field station, but it does not state the immersion depth of the sensor; it only notes a fixed intake and service metadata."
+        },
+        {
+          "chunk_id": "aaf397b8-fc4b-5d7d-a9c2-d01eebaf5703",
+          "rrf_score": 0.6666666666666666,
+          "score": 1.0,
+          "reason": "The passage states the sensor immersion depth as 2.4 metres, which directly answers the question."
+        }
+      ],
+      "retrieval": {
+        "branches": {
+          "dense": [
+            "babd91ad-5fd2-5430-9d64-f74b62e40136",
+            "aaf397b8-fc4b-5d7d-a9c2-d01eebaf5703"
+          ],
+          "bm25": [
+            "babd91ad-5fd2-5430-9d64-f74b62e40136",
+            "aaf397b8-fc4b-5d7d-a9c2-d01eebaf5703"
+          ]
+        },
+        "fused": [
+          "babd91ad-5fd2-5430-9d64-f74b62e40136",
+          "aaf397b8-fc4b-5d7d-a9c2-d01eebaf5703"
+        ]
+      }
+    },
+    {
+      "number": 5,
+      "expected": "CORRECT",
+      "question": "How many days are there between calibrations at North Pier?",
+      "allow_web": false,
+      "actual": "CORRECT",
+      "answer": "There are 45 days between calibrations [S1]. ",
+      "answer_status": "answered",
+      "web_status": "not_needed",
+      "counts": {
+        "retrieved_chunks": 2,
+        "local_items_used": 1,
+        "web_items_used": 0
+      },
+      "sources": [
+        {
+          "document_id": "6801c44a-d929-458f-801a-e543574f5ff5",
+          "filename": "north-pier.pdf",
+          "chunk_id": "aaf397b8-fc4b-5d7d-a9c2-d01eebaf5703",
+          "heading_path": [
+            "Operating settings"
+          ],
+          "workspace_id": "5a4cd453-ab17-452f-9cb1-7e42019126b4",
+          "type": "pdf",
+          "text": "Sampling interval, Documented value = 9 minutes.\nBattery reserve, Documented value = 18 hours.\nCalibration cycle, Documented value = 45 days\nIntake schematic.\nThe probe hangs beneath the outer end of the pier.",
+          "page_numbers": [
+            1
+          ],
+          "page_number": 1,
+          "id": "S1"
+        }
+      ],
+      "scores": [
+        {
+          "chunk_id": "babd91ad-5fd2-5430-9d64-f74b62e40136",
+          "rrf_score": 1.0,
+          "score": 0.0,
+          "reason": "The passage identifies the North Pier field station but does not mention calibration frequency or the number of days between calibrations."
+        },
+        {
+          "chunk_id": "aaf397b8-fc4b-5d7d-a9c2-d01eebaf5703",
+          "rrf_score": 0.6666666666666666,
+          "score": 1.0,
+          "reason": "Directly answers the question by providing the requested value (45) from the passage."
+        }
+      ],
+      "retrieval": {
+        "branches": {
+          "dense": [
+            "babd91ad-5fd2-5430-9d64-f74b62e40136",
+            "aaf397b8-fc4b-5d7d-a9c2-d01eebaf5703"
+          ],
+          "bm25": [
+            "babd91ad-5fd2-5430-9d64-f74b62e40136",
+            "aaf397b8-fc4b-5d7d-a9c2-d01eebaf5703"
+          ]
+        },
+        "fused": [
+          "babd91ad-5fd2-5430-9d64-f74b62e40136",
+          "aaf397b8-fc4b-5d7d-a9c2-d01eebaf5703"
+        ]
+      }
+    },
+    {
+      "number": 6,
+      "expected": "AMBIGUOUS",
+      "question": "Give the service identifiers for both North Pier and South Marsh. What are their differences?",
+      "allow_web": true,
+      "actual": "AMBIGUOUS",
+      "answer": "The evidence identifies North Pier\u2019s service identifier as NP-417 [S1]. The service identifier for South Marsh is not supported by the evidence, so the difference between North Pier\u2019s and South Marsh\u2019s service identifiers cannot be determined from the available evidence.",
+      "answer_status": "partial",
+      "web_status": "used",
+      "counts": {
+        "retrieved_chunks": 2,
+        "local_items_used": 1,
+        "web_items_used": 1
+      },
+      "sources": [
+        {
+          "document_id": "6801c44a-d929-458f-801a-e543574f5ff5",
+          "filename": "north-pier.pdf",
+          "chunk_id": "babd91ad-5fd2-5430-9d64-f74b62e40136",
+          "heading_path": [
+            "North Pier field station"
+          ],
+          "workspace_id": "5a4cd453-ab17-452f-9cb1-7e42019126b4",
+          "type": "pdf",
+          "text": "The North Pier station logs water temperature at a fixed intake.\nIts service identifier is NP-417.",
+          "page_numbers": [
+            1
+          ],
+          "page_number": 1,
+          "id": "S1"
+        }
+      ],
+      "scores": [
+        {
+          "chunk_id": "babd91ad-5fd2-5430-9d64-f74b62e40136",
+          "rrf_score": 1.0,
+          "score": 0.5,
+          "reason": "The passage provides North Pier's service identifier (NP-417), but it does not provide South Marsh's service identifier or explain how the two differ."
+        },
+        {
+          "chunk_id": "aaf397b8-fc4b-5d7d-a9c2-d01eebaf5703",
+          "rrf_score": 0.6666666666666666,
+          "score": 0.0,
+          "reason": "The passage only describes operating settings and an intake schematic. It does not mention service identifiers for North Pier or South Marsh, nor any difference between them."
+        }
+      ],
+      "retrieval": {
+        "branches": {
+          "dense": [
+            "babd91ad-5fd2-5430-9d64-f74b62e40136",
+            "aaf397b8-fc4b-5d7d-a9c2-d01eebaf5703"
+          ],
+          "bm25": [
+            "babd91ad-5fd2-5430-9d64-f74b62e40136",
+            "aaf397b8-fc4b-5d7d-a9c2-d01eebaf5703"
+          ]
+        },
+        "fused": [
+          "babd91ad-5fd2-5430-9d64-f74b62e40136",
+          "aaf397b8-fc4b-5d7d-a9c2-d01eebaf5703"
+        ]
+      }
+    },
+    {
+      "number": 7,
+      "expected": "AMBIGUOUS",
+      "question": "Compare North Pier's sampling interval with South Marsh's sampling interval.",
+      "allow_web": false,
+      "actual": "AMBIGUOUS",
+      "answer": "North Pier's sampling interval is 9 minutes [S2]. The available evidence does not provide South Marsh's sampling interval, so the comparison cannot be determined.",
+      "answer_status": "partial",
+      "web_status": "disabled",
+      "counts": {
+        "retrieved_chunks": 2,
+        "local_items_used": 2,
+        "web_items_used": 0
+      },
+      "sources": [
+        {
+          "document_id": "6801c44a-d929-458f-801a-e543574f5ff5",
+          "filename": "north-pier.pdf",
+          "chunk_id": "aaf397b8-fc4b-5d7d-a9c2-d01eebaf5703",
+          "heading_path": [
+            "Operating settings"
+          ],
+          "workspace_id": "5a4cd453-ab17-452f-9cb1-7e42019126b4",
+          "type": "pdf",
+          "text": "Sampling interval, Documented value = 9 minutes.\nBattery reserve, Documented value = 18 hours.",
+          "page_numbers": [
+            1
+          ],
+          "page_number": 1,
+          "id": "S2"
+        }
+      ],
+      "scores": [
+        {
+          "chunk_id": "babd91ad-5fd2-5430-9d64-f74b62e40136",
+          "rrf_score": 1.0,
+          "score": 0.5,
+          "reason": "The passage mentions North Pier and that samples are logged, but it does not state North Pier's sampling interval or provide any information about South Marsh's sampling interval for comparison."
+        },
+        {
+          "chunk_id": "aaf397b8-fc4b-5d7d-a9c2-d01eebaf5703",
+          "rrf_score": 0.6666666666666666,
+          "score": 0.5,
+          "reason": "The passage gives a sampling interval of 9 minutes for a pier, but it does not identify it as North Pier and provides no South Marsh interval, so only one side of the comparison is partially addressed."
+        }
+      ],
+      "retrieval": {
+        "branches": {
+          "dense": [
+            "babd91ad-5fd2-5430-9d64-f74b62e40136",
+            "aaf397b8-fc4b-5d7d-a9c2-d01eebaf5703"
+          ],
+          "bm25": [
+            "babd91ad-5fd2-5430-9d64-f74b62e40136",
+            "aaf397b8-fc4b-5d7d-a9c2-d01eebaf5703"
+          ]
+        },
+        "fused": [
+          "babd91ad-5fd2-5430-9d64-f74b62e40136",
+          "aaf397b8-fc4b-5d7d-a9c2-d01eebaf5703"
+        ]
+      }
+    },
+    {
+      "number": 8,
+      "expected": "AMBIGUOUS",
+      "question": "Compare battery endurance at North Pier and South Marsh. How many hours apart are they?",
+      "allow_web": false,
+      "actual": "AMBIGUOUS",
+      "answer": "I don't know based on the available evidence.",
+      "answer_status": "insufficient_evidence",
+      "web_status": "disabled",
+      "counts": {
+        "retrieved_chunks": 2,
+        "local_items_used": 1,
+        "web_items_used": 0
+      },
+      "sources": [],
+      "scores": [
+        {
+          "chunk_id": "aaf397b8-fc4b-5d7d-a9c2-d01eebaf5703",
+          "rrf_score": 0.8333333333333333,
+          "score": 0.5,
+          "reason": "The passage gives a battery reserve value, but it does not identify values for both North Pier and South Marsh or provide their difference."
+        },
+        {
+          "chunk_id": "babd91ad-5fd2-5430-9d64-f74b62e40136",
+          "rrf_score": 0.8333333333333333,
+          "score": 0.0,
+          "reason": "The passage only mentions North Pier field station and its water-temperature logging; it provides no battery endurance for North Pier or South Marsh, so it does not answer the comparison question."
+        }
+      ],
+      "retrieval": {
+        "branches": {
+          "dense": [
+            "aaf397b8-fc4b-5d7d-a9c2-d01eebaf5703",
+            "babd91ad-5fd2-5430-9d64-f74b62e40136"
+          ],
+          "bm25": [
+            "babd91ad-5fd2-5430-9d64-f74b62e40136",
+            "aaf397b8-fc4b-5d7d-a9c2-d01eebaf5703"
+          ]
+        },
+        "fused": [
+          "aaf397b8-fc4b-5d7d-a9c2-d01eebaf5703",
+          "babd91ad-5fd2-5430-9d64-f74b62e40136"
+        ]
+      }
+    },
+    {
+      "number": 9,
+      "expected": "AMBIGUOUS",
+      "question": "Compare the sensor immersion depths at North Pier and South Marsh. Which is deeper?",
+      "allow_web": false,
+      "actual": "INCORRECT",
+      "answer": "I don't know based on the available evidence.",
+      "answer_status": "insufficient_evidence",
+      "web_status": "disabled",
+      "counts": {
+        "retrieved_chunks": 2,
+        "local_items_used": 0,
+        "web_items_used": 0
+      },
+      "sources": [],
+      "scores": [
+        {
+          "chunk_id": "babd91ad-5fd2-5430-9d64-f74b62e40136",
+          "rrf_score": 0.8333333333333333,
+          "score": 0.0,
+          "reason": "The passage is about a field station and its logger, while the question is about offline conversation availability; it does not answer the question."
+        },
+        {
+          "chunk_id": "aaf397b8-fc4b-5d7d-a9c2-d01eebaf5703",
+          "rrf_score": 0.5,
+          "score": 0.0,
+          "reason": "The question is not a relevant request, and the passage does not answer it."
+        }
+      ],
+      "retrieval": {
+        "branches": {
+          "dense": [
+            "aaf397b8-fc4b-5d7d-a9c2-d01eebaf5703",
+            "babd91ad-5fd2-5430-9d64-f74b62e40136"
+          ],
+          "bm25": [
+            "babd91ad-5fd2-5430-9d64-f74b62e40136"
+          ]
+        },
+        "fused": [
+          "babd91ad-5fd2-5430-9d64-f74b62e40136",
+          "aaf397b8-fc4b-5d7d-a9c2-d01eebaf5703"
+        ]
+      }
+    },
+    {
+      "number": 10,
+      "expected": "AMBIGUOUS",
+      "question": "Give the calibration cycles at both North Pier and South Marsh and explain which is longer.",
+      "allow_web": false,
+      "actual": "AMBIGUOUS",
+      "answer": "North Pier's calibration cycle is 45 days [S1]. The available evidence does not provide South Marsh's calibration cycle, so the unresolved part is South Marsh's calibration cycle and which calibration cycle is longer cannot be determined from the available evidence.",
+      "answer_status": "partial",
+      "web_status": "disabled",
+      "counts": {
+        "retrieved_chunks": 2,
+        "local_items_used": 1,
+        "web_items_used": 0
+      },
+      "sources": [
+        {
+          "document_id": "6801c44a-d929-458f-801a-e543574f5ff5",
+          "filename": "north-pier.pdf",
+          "chunk_id": "aaf397b8-fc4b-5d7d-a9c2-d01eebaf5703",
+          "heading_path": [
+            "Operating settings"
+          ],
+          "workspace_id": "5a4cd453-ab17-452f-9cb1-7e42019126b4",
+          "type": "pdf",
+          "text": "Sampling interval, Documented value = 9 minutes.\nBattery reserve, Documented value = 18 hours.\nSensor immersion depth, Documented value = 2.4 metres.\nCalibration cycle, Documented value = 45 days\nIntake schematic.\nThe probe hangs beneath the outer end of the pier.",
+          "page_numbers": [
+            1
+          ],
+          "page_number": 1,
+          "id": "S1"
+        }
+      ],
+      "scores": [
+        {
+          "chunk_id": "aaf397b8-fc4b-5d7d-a9c2-d01eebaf5703",
+          "rrf_score": 0.8333333333333333,
+          "score": 0.5,
+          "reason": "The passage gives one calibration cycle (45 days) and refers to a pier, but it does not specify North Pier versus South Marsh or provide both calibration cycles needed for comparison."
+        },
+        {
+          "chunk_id": "babd91ad-5fd2-5430-9d64-f74b62e40136",
+          "rrf_score": 0.8333333333333333,
+          "score": 0.1,
+          "reason": "The passage mentions North Pier but does not provide calibration cycles for North Pier or South Marsh, and it does not mention South Marsh at all, so it only marginally relates to the question."
+        }
+      ],
+      "retrieval": {
+        "branches": {
+          "dense": [
+            "aaf397b8-fc4b-5d7d-a9c2-d01eebaf5703",
+            "babd91ad-5fd2-5430-9d64-f74b62e40136"
+          ],
+          "bm25": [
+            "babd91ad-5fd2-5430-9d64-f74b62e40136",
+            "aaf397b8-fc4b-5d7d-a9c2-d01eebaf5703"
+          ]
+        },
+        "fused": [
+          "aaf397b8-fc4b-5d7d-a9c2-d01eebaf5703",
+          "babd91ad-5fd2-5430-9d64-f74b62e40136"
+        ]
+      }
+    },
+    {
+      "number": 11,
+      "expected": "INCORRECT",
+      "question": "Who painted The Starry Night?",
+      "allow_web": true,
+      "actual": "INCORRECT",
+      "answer": "Vincent van Gogh painted The Starry Night [S1]. The Starry Night is an oil-on-canvas painting by the Dutch Post-Impressionist painter Vincent van Gogh [S1]. It was painted in June 1889 [S1]. It depicts the view from the east-facing window of his asylum room at Saint-R\u00e9my-de-Provence, just before sunrise, with the addition of an imaginary village [S1]. It has been in the permanent collection of the Museum of Modern Art in New York City since 1941 [S1]. It was acquired through the Lillie P. Bliss Bequest [S1]. It is described as a touchstone of modern art [S1]. No unresolved part is identified for this question based on the available evidence [S1]. No history-derived claim is needed for this answer.",
+      "answer_status": "answered",
+      "web_status": "used",
+      "counts": {
+        "retrieved_chunks": 2,
+        "local_items_used": 0,
+        "web_items_used": 1
+      },
+      "sources": [
+        {
+          "type": "web",
+          "url": "https://en.wikipedia.org/wiki/The_Starry_Night",
+          "title": "The Starry Night - Wikipedia",
+          "text": "The Starry Night is an oil-on-canvas painting by the Dutch Post-Impressionist painter Vincent van Gogh.\nPainted in June 1889, it depicts the view from the east-facing window of his asylum room at Saint-R\u00e9my-de-Provence, just before sunrise, with the addition of an imaginary village.\nIt has been in the permanent collection of the Museum of Modern Art in New York City since 1941, acquired through th",
+          "id": "S1"
+        }
+      ],
+      "scores": [
+        {
+          "chunk_id": "babd91ad-5fd2-5430-9d64-f74b62e40136",
+          "rrf_score": 0.8333333333333333,
+          "score": 0.0,
+          "reason": "The passage is unrelated to the question and does not identify the painter."
+        },
+        {
+          "chunk_id": "aaf397b8-fc4b-5d7d-a9c2-d01eebaf5703",
+          "rrf_score": 0.8333333333333333,
+          "score": 0.0,
+          "reason": "The passage describes operating settings for a sensor or probe and does not answer who painted The Starry Night."
+        }
+      ],
+      "retrieval": {
+        "branches": {
+          "dense": [
+            "babd91ad-5fd2-5430-9d64-f74b62e40136",
+            "aaf397b8-fc4b-5d7d-a9c2-d01eebaf5703"
+          ],
+          "bm25": [
+            "aaf397b8-fc4b-5d7d-a9c2-d01eebaf5703",
+            "babd91ad-5fd2-5430-9d64-f74b62e40136"
+          ]
+        },
+        "fused": [
+          "babd91ad-5fd2-5430-9d64-f74b62e40136",
+          "aaf397b8-fc4b-5d7d-a9c2-d01eebaf5703"
+        ]
+      }
+    },
+    {
+      "number": 12,
+      "expected": "INCORRECT",
+      "question": "What is the capital city of Iceland?",
+      "allow_web": false,
+      "actual": "INCORRECT",
+      "answer": "I don't know based on the available evidence.",
+      "answer_status": "insufficient_evidence",
+      "web_status": "disabled",
+      "counts": {
+        "retrieved_chunks": 2,
+        "local_items_used": 0,
+        "web_items_used": 0
+      },
+      "sources": [],
+      "scores": [
+        {
+          "chunk_id": "aaf397b8-fc4b-5d7d-a9c2-d01eebaf5703",
+          "rrf_score": 0.5,
+          "score": 0.0,
+          "reason": "The question is malformed and does not ask a discernible question, so the passage cannot be judged as answering it."
+        },
+        {
+          "chunk_id": "babd91ad-5fd2-5430-9d64-f74b62e40136",
+          "rrf_score": 0.3333333333333333,
+          "score": 0.0,
+          "reason": "The question is malformed and does not ask for information that the passage can answer."
+        }
+      ],
+      "retrieval": {
+        "branches": {
+          "dense": [
+            "aaf397b8-fc4b-5d7d-a9c2-d01eebaf5703",
+            "babd91ad-5fd2-5430-9d64-f74b62e40136"
+          ],
+          "bm25": []
+        },
+        "fused": [
+          "aaf397b8-fc4b-5d7d-a9c2-d01eebaf5703",
+          "babd91ad-5fd2-5430-9d64-f74b62e40136"
+        ]
+      }
+    },
+    {
+      "number": 13,
+      "expected": "INCORRECT",
+      "question": "What is the chemical symbol for tungsten?",
+      "allow_web": false,
+      "actual": "INCORRECT",
+      "answer": "I don't know based on the available evidence.",
+      "answer_status": "insufficient_evidence",
+      "web_status": "disabled",
+      "counts": {
+        "retrieved_chunks": 2,
+        "local_items_used": 0,
+        "web_items_used": 0
+      },
+      "sources": [],
+      "scores": [
+        {
+          "chunk_id": "aaf397b8-fc4b-5d7d-a9c2-d01eebaf5703",
+          "rrf_score": 0.8333333333333333,
+          "score": 0.0,
+          "reason": "The passage does not mention tungsten or its chemical symbol."
+        },
+        {
+          "chunk_id": "babd91ad-5fd2-5430-9d64-f74b62e40136",
+          "rrf_score": 0.8333333333333333,
+          "score": 0.0,
+          "reason": "The passage is about a field station and has no information about the chemical symbol for tungsten."
+        }
+      ],
+      "retrieval": {
+        "branches": {
+          "dense": [
+            "aaf397b8-fc4b-5d7d-a9c2-d01eebaf5703",
+            "babd91ad-5fd2-5430-9d64-f74b62e40136"
+          ],
+          "bm25": [
+            "babd91ad-5fd2-5430-9d64-f74b62e40136",
+            "aaf397b8-fc4b-5d7d-a9c2-d01eebaf5703"
+          ]
+        },
+        "fused": [
+          "aaf397b8-fc4b-5d7d-a9c2-d01eebaf5703",
+          "babd91ad-5fd2-5430-9d64-f74b62e40136"
+        ]
+      }
+    },
+    {
+      "number": 14,
+      "expected": "INCORRECT",
+      "question": "Who wrote the novel Middlemarch?",
+      "allow_web": false,
+      "actual": "INCORRECT",
+      "answer": "I don't know based on the available evidence.",
+      "answer_status": "insufficient_evidence",
+      "web_status": "disabled",
+      "counts": {
+        "retrieved_chunks": 2,
+        "local_items_used": 0,
+        "web_items_used": 0
+      },
+      "sources": [],
+      "scores": [
+        {
+          "chunk_id": "aaf397b8-fc4b-5d7d-a9c2-d01eebaf5703",
+          "rrf_score": 1.0,
+          "score": 0.0,
+          "reason": "The input question is a statement of inability to answer rather than a query addressed by the passage, and the passage only lists operating settings."
+        },
+        {
+          "chunk_id": "babd91ad-5fd2-5430-9d64-f74b62e40136",
+          "rrf_score": 0.6666666666666666,
+          "score": 0.0,
+          "reason": "The question is a meta-statement, not a query about the passage, and does not relate to the North Pier field station details."
+        }
+      ],
+      "retrieval": {
+        "branches": {
+          "dense": [
+            "aaf397b8-fc4b-5d7d-a9c2-d01eebaf5703",
+            "babd91ad-5fd2-5430-9d64-f74b62e40136"
+          ],
+          "bm25": [
+            "aaf397b8-fc4b-5d7d-a9c2-d01eebaf5703",
+            "babd91ad-5fd2-5430-9d64-f74b62e40136"
+          ]
+        },
+        "fused": [
+          "aaf397b8-fc4b-5d7d-a9c2-d01eebaf5703",
+          "babd91ad-5fd2-5430-9d64-f74b62e40136"
+        ]
+      }
+    },
+    {
+      "number": 15,
+      "expected": "INCORRECT",
+      "question": "What is the largest moon of Saturn?",
+      "allow_web": false,
+      "actual": "INCORRECT",
+      "answer": "I don't know based on the available evidence.",
+      "answer_status": "insufficient_evidence",
+      "web_status": "disabled",
+      "counts": {
+        "retrieved_chunks": 2,
+        "local_items_used": 0,
+        "web_items_used": 0
+      },
+      "sources": [],
+      "scores": [
+        {
+          "chunk_id": "aaf397b8-fc4b-5d7d-a9c2-d01eebaf5703",
+          "rrf_score": 0.8333333333333333,
+          "score": 0.0,
+          "reason": "The passage is about operating settings and an intake schematic; it does not answer what the largest moon of Saturn is."
+        },
+        {
+          "chunk_id": "babd91ad-5fd2-5430-9d64-f74b62e40136",
+          "rrf_score": 0.8333333333333333,
+          "score": 0.0,
+          "reason": "The passage is about a pier field station and water temperature logging, so it is irrelevant to the question about Saturn's largest moon."
+        }
+      ],
+      "retrieval": {
+        "branches": {
+          "dense": [
+            "aaf397b8-fc4b-5d7d-a9c2-d01eebaf5703",
+            "babd91ad-5fd2-5430-9d64-f74b62e40136"
+          ],
+          "bm25": [
+            "babd91ad-5fd2-5430-9d64-f74b62e40136",
+            "aaf397b8-fc4b-5d7d-a9c2-d01eebaf5703"
+          ]
+        },
+        "fused": [
+          "aaf397b8-fc4b-5d7d-a9c2-d01eebaf5703",
+          "babd91ad-5fd2-5430-9d64-f74b62e40136"
+        ]
+      }
+    }
+  ],
+  "distribution": {
+    "CORRECT": 5,
+    "AMBIGUOUS": 4,
+    "INCORRECT": 6
+  }
+}
