@@ -1,0 +1,173 @@
+[
+ {
+  "n": 1,
+  "expected": "CORRECT",
+  "route": "CORRECT",
+  "route_ok": true,
+  "seconds": 6.8,
+  "status": 200,
+  "question": "According to the WEF Future of Jobs Report 2025, how many new jobs will be created and how many displaced by 2030?",
+  "reference": "170 million created, 92 million displaced",
+  "answer_status": "answered",
+  "web_status": "not_needed",
+  "answer": "According to the WEF Future of Jobs Report 2025, 170 million new jobs will be created and 92 million jobs will be displaced by 2030, resulting in a net gain of 78 million jobs. [S1][S2][S3]",
+  "scores": [
+   1.0,
+   1.0,
+   1.0,
+   0.0
+  ],
+  "sources": [
+   "AI_and_the_Future_of_Work_2026.pdf",
+   "AI_and_the_Future_of_Work_2026.pdf",
+   "AI_and_the_Future_of_Work_2026.pdf"
+  ]
+ },
+ {
+  "n": 2,
+  "expected": "CORRECT",
+  "route": "CORRECT",
+  "route_ok": true,
+  "seconds": 6.9,
+  "status": 200,
+  "question": "How many AI-cited announced US job cuts did Challenger record for full year 2025?",
+  "reference": "54,836",
+  "answer_status": "answered",
+  "web_status": "not_needed",
+  "answer": "54,836 AI-cited announced US job cuts were recorded by Challenger for full year 2025. [S2][S3]",
+  "scores": [
+   0.95,
+   1.0,
+   0.0,
+   0.95
+  ],
+  "sources": [
+   "AI_and_the_Future_of_Work_2026.pdf",
+   "AI_and_the_Future_of_Work_2026.pdf"
+  ]
+ },
+ {
+  "n": 3,
+  "expected": "CORRECT",
+  "route": "CORRECT",
+  "route_ok": true,
+  "seconds": 7.2,
+  "status": 200,
+  "question": "What did Mercer's 2026 survey find about worker concern over AI-driven job loss?",
+  "reference": "28% (2024) -> 40% (2026), 12,000 people",
+  "answer_status": "answered",
+  "web_status": "not_needed",
+  "answer": "Mercer's 2026 Global Talent Trends survey of 12,000 people worldwide found that concern about job loss due to AI rose from 28% in 2024 to 40% in 2026. Additionally, 62% of employees said leaders underestimate the emotional and psychological impact of AI. [S1][S2]",
+  "scores": [
+   1.0,
+   1.0,
+   0.0,
+   0.0
+  ],
+  "sources": [
+   "AI_and_the_Future_of_Work_2026.pdf",
+   "AI_and_the_Future_of_Work_2026.pdf"
+  ]
+ },
+ {
+  "n": 4,
+  "expected": "AMBIGUOUS",
+  "route": "AMBIGUOUS",
+  "route_ok": true,
+  "seconds": 20.8,
+  "status": 200,
+  "question": "How does the IMF's estimate of jobs exposed to AI compare with Goldman Sachs' 2023 estimate of 300 million jobs exposed to automation?",
+  "reference": "IMF ~40% (60% advanced) from PDF; Goldman 300M from web",
+  "answer_status": "partial",
+  "web_status": "used",
+  "answer": "The IMF estimates that about 40% of global jobs are exposed to AI (60% in advanced economies), while Goldman Sachs' 2023 estimate states that the equivalent of 300 million full-time jobs globally are exposed to automation. The evidence provides both figures but does not directly compare them or convert the IMF's percentage into an absolute number of jobs for a direct numerical comparison. The unresolved part is the lack of a direct comparison or conversion between the IMF's percentage estimate and Goldman Sachs' 300 million job estimate in the provided evidence. The IMF's 40% figure is from a 2026 report, while Goldman Sachs' 300 million figure is from 2023, which may also affect comparability due to different timeframes and methodologies. [S1][S2][S3]",
+  "scores": [
+   0.0,
+   0.0,
+   0.5,
+   0.0
+  ],
+  "sources": [
+   "AI_and_the_Future_of_Work_2026.pdf",
+   "https://actigy.com/resources/ai-job-displacement-statistics",
+   "https://history.itlibra.com/en/events/goldman-sachs-ai-jobs-2023"
+  ]
+ },
+ {
+  "n": 5,
+  "expected": "AMBIGUOUS",
+  "route": "AMBIGUOUS",
+  "route_ok": true,
+  "seconds": 10.1,
+  "status": 200,
+  "question": "When do the EU AI Act high-risk obligations for employment AI apply, and what is the maximum fine for violating them?",
+  "reference": "Timeline from PDF; fines (up to EUR 15M / 3%) from web",
+  "answer_status": "answered",
+  "web_status": "used",
+  "answer": "The EU AI Act high-risk obligations for employment AI apply from **2 December 2027** (postponed from the original 2 August 2026 date by the Digital Omnibus on AI). The maximum fine for violating high-risk obligations is **€15 million or 3% of global annual turnover**, whichever is higher. (Fines of €35 million or 7% apply to prohibited practices, not high-risk violations.) [S1][S2][S6][S3]",
+  "scores": [
+   0.55,
+   0.55,
+   0.0,
+   0.0
+  ],
+  "sources": [
+   "AI_and_the_Future_of_Work_2026.pdf",
+   "AI_and_the_Future_of_Work_2026.pdf",
+   "https://omnivoo.com/blog/eu-ai-act-contractor-hiring-systems-2026",
+   "https://www.hiretruffle.com/blog/eu-ai-act-hiring#:~:text=From%20August%202026%2C%20high%2Drisk,decisions%2C%20available%20to%20affected%20persons"
+  ]
+ },
+ {
+  "n": 6,
+  "expected": "INCORRECT",
+  "route": "INCORRECT",
+  "route_ok": true,
+  "seconds": 8.1,
+  "status": 200,
+  "question": "Who won the 2022 FIFA World Cup final and what was the score?",
+  "reference": "Argentina beat France, 3-3, 4-2 on penalties",
+  "answer_status": "answered",
+  "web_status": "used",
+  "answer": "Argentina won the 2022 FIFA World Cup final against France. The match ended 3–3 after extra time, and Argentina won 4–2 on penalties. [S1][S2][S3][S4][S5]",
+  "scores": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "sources": [
+   "https://www.jagranjosh.com/general-knowledge/which-team-lifted-the-fifa-world-cup-trophy-in-2022-here-is-the-full-recap-1820010648-1",
+   "https://www.fussball-wm.eu/en/wc-2022",
+   "https://thesportscast.net/2025/09/10/who-won-the-last-world-cup-fifa-world-cup-2022-champion",
+   "https://www.sportingnews.com/in/football/news/who-won-2022-fifa-world-cup-final-score-result-highlights-qatar/aar5gfviuuapvkmcq3tf7dep",
+   "https://www.sofascore.com/news/we-were-the-champions-2022-qatar-fifa-world-cup-recap"
+  ]
+ },
+ {
+  "n": 7,
+  "expected": "INCORRECT",
+  "route": "INCORRECT",
+  "route_ok": true,
+  "seconds": 9.8,
+  "status": 200,
+  "question": "What is the boiling point of water at sea level in Fahrenheit?",
+  "reference": "212 F",
+  "answer_status": "answered",
+  "web_status": "used",
+  "answer": "The boiling point of water at sea level is 212°F (100°C) under standard atmospheric pressure. This is confirmed by multiple sources including the U.S. Geological Survey and various scientific references. [S1][S2][S3][S4][S5]",
+  "scores": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "sources": [
+   "https://completewaterguide.com/what-is-the-boiling-point-of-water",
+   "https://www.ebsco.com/research-starters/science/boiling-points#:~:text=For%20instance%2C%20water%2C%20a%20common,molecular%20structure%20and%20vapor%20pressures.",
+   "https://kitchprep.com/at-what-temperature-does-water-boil-fahrenheit",
+   "https://kitchenfact.com/at-what-temperature-does-water-boil-at-sea-level",
+   "https://completeera.com/boiling-point-of-water-in-fahrenheit-quick-conversion-guide"
+  ]
+ }
+]
