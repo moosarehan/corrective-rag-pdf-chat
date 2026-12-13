@@ -1,0 +1,921 @@
+{
+  "mode": "controlled",
+  "workspace": "81872548-7cbb-4695-9a82-10bb5a41f9a1",
+  "document": "37f6f77e-9316-46c5-b700-bdb47c3df3fc",
+  "structure": {
+    "pages": 1,
+    "pictures": 1,
+    "tables": 1
+  },
+  "thread_id": "d447f46d-cc22-49ba-969d-0e609f3eefd8",
+  "cases": [
+    {
+      "number": 1,
+      "expected": "CORRECT",
+      "question": "What service identifier is assigned to the North Pier field station?",
+      "allow_web": false,
+      "actual": "CORRECT",
+      "answer": "Its service identifier is NP-417. [S1]",
+      "answer_status": "answered",
+      "web_status": "not_needed",
+      "counts": {
+        "retrieved_chunks": 2,
+        "local_items_used": 1,
+        "web_items_used": 0
+      },
+      "sources": [
+        {
+          "document_id": "37f6f77e-9316-46c5-b700-bdb47c3df3fc",
+          "filename": "north-pier.pdf",
+          "chunk_id": "b5f13a52-fe93-5ca1-9487-5caee4a55771",
+          "heading_path": [
+            "North Pier field station"
+          ],
+          "workspace_id": "81872548-7cbb-4695-9a82-10bb5a41f9a1",
+          "type": "pdf",
+          "text": "Its service identifier is NP-417.",
+          "page_numbers": [
+            1
+          ],
+          "page_number": 1,
+          "id": "S1"
+        }
+      ],
+      "scores": [
+        {
+          "chunk_id": "b5f13a52-fe93-5ca1-9487-5caee4a55771",
+          "rrf_score": 1.0,
+          "score": 0.92,
+          "reason": "Controlled expected-fact match"
+        },
+        {
+          "chunk_id": "13d1b618-8673-5580-8c60-6fc053593cfe",
+          "rrf_score": 0.6666666666666666,
+          "score": 0.1,
+          "reason": "Controlled expected-fact match"
+        }
+      ],
+      "retrieval": {
+        "branches": {
+          "dense": [
+            "b5f13a52-fe93-5ca1-9487-5caee4a55771",
+            "13d1b618-8673-5580-8c60-6fc053593cfe"
+          ],
+          "bm25": [
+            "b5f13a52-fe93-5ca1-9487-5caee4a55771",
+            "13d1b618-8673-5580-8c60-6fc053593cfe"
+          ]
+        },
+        "fused": [
+          "b5f13a52-fe93-5ca1-9487-5caee4a55771",
+          "13d1b618-8673-5580-8c60-6fc053593cfe"
+        ]
+      }
+    },
+    {
+      "number": 2,
+      "expected": "CORRECT",
+      "question": "How frequently does North Pier take a temperature sample?",
+      "allow_web": false,
+      "actual": "CORRECT",
+      "answer": "Sampling interval, Documented value = 9 minutes. [S1]",
+      "answer_status": "answered",
+      "web_status": "not_needed",
+      "counts": {
+        "retrieved_chunks": 2,
+        "local_items_used": 1,
+        "web_items_used": 0
+      },
+      "sources": [
+        {
+          "document_id": "37f6f77e-9316-46c5-b700-bdb47c3df3fc",
+          "filename": "north-pier.pdf",
+          "chunk_id": "13d1b618-8673-5580-8c60-6fc053593cfe",
+          "heading_path": [
+            "Operating settings"
+          ],
+          "workspace_id": "81872548-7cbb-4695-9a82-10bb5a41f9a1",
+          "type": "pdf",
+          "text": "Sampling interval, Documented value = 9 minutes.",
+          "page_numbers": [
+            1
+          ],
+          "page_number": 1,
+          "id": "S1"
+        }
+      ],
+      "scores": [
+        {
+          "chunk_id": "b5f13a52-fe93-5ca1-9487-5caee4a55771",
+          "rrf_score": 1.0,
+          "score": 0.1,
+          "reason": "Controlled expected-fact match"
+        },
+        {
+          "chunk_id": "13d1b618-8673-5580-8c60-6fc053593cfe",
+          "rrf_score": 0.6666666666666666,
+          "score": 0.92,
+          "reason": "Controlled expected-fact match"
+        }
+      ],
+      "retrieval": {
+        "branches": {
+          "dense": [
+            "b5f13a52-fe93-5ca1-9487-5caee4a55771",
+            "13d1b618-8673-5580-8c60-6fc053593cfe"
+          ],
+          "bm25": [
+            "b5f13a52-fe93-5ca1-9487-5caee4a55771",
+            "13d1b618-8673-5580-8c60-6fc053593cfe"
+          ]
+        },
+        "fused": [
+          "b5f13a52-fe93-5ca1-9487-5caee4a55771",
+          "13d1b618-8673-5580-8c60-6fc053593cfe"
+        ]
+      }
+    },
+    {
+      "number": 3,
+      "expected": "CORRECT",
+      "question": "How long can the North Pier battery reserve last?",
+      "allow_web": false,
+      "actual": "CORRECT",
+      "answer": "Battery reserve, Documented value = 18 hours. [S1]",
+      "answer_status": "answered",
+      "web_status": "not_needed",
+      "counts": {
+        "retrieved_chunks": 2,
+        "local_items_used": 1,
+        "web_items_used": 0
+      },
+      "sources": [
+        {
+          "document_id": "37f6f77e-9316-46c5-b700-bdb47c3df3fc",
+          "filename": "north-pier.pdf",
+          "chunk_id": "13d1b618-8673-5580-8c60-6fc053593cfe",
+          "heading_path": [
+            "Operating settings"
+          ],
+          "workspace_id": "81872548-7cbb-4695-9a82-10bb5a41f9a1",
+          "type": "pdf",
+          "text": "Battery reserve, Documented value = 18 hours.",
+          "page_numbers": [
+            1
+          ],
+          "page_number": 1,
+          "id": "S1"
+        }
+      ],
+      "scores": [
+        {
+          "chunk_id": "13d1b618-8673-5580-8c60-6fc053593cfe",
+          "rrf_score": 1.0,
+          "score": 0.92,
+          "reason": "Controlled expected-fact match"
+        },
+        {
+          "chunk_id": "b5f13a52-fe93-5ca1-9487-5caee4a55771",
+          "rrf_score": 0.6666666666666666,
+          "score": 0.1,
+          "reason": "Controlled expected-fact match"
+        }
+      ],
+      "retrieval": {
+        "branches": {
+          "dense": [
+            "13d1b618-8673-5580-8c60-6fc053593cfe",
+            "b5f13a52-fe93-5ca1-9487-5caee4a55771"
+          ],
+          "bm25": [
+            "13d1b618-8673-5580-8c60-6fc053593cfe",
+            "b5f13a52-fe93-5ca1-9487-5caee4a55771"
+          ]
+        },
+        "fused": [
+          "13d1b618-8673-5580-8c60-6fc053593cfe",
+          "b5f13a52-fe93-5ca1-9487-5caee4a55771"
+        ]
+      }
+    },
+    {
+      "number": 4,
+      "expected": "CORRECT",
+      "question": "At what depth is its sensor immersed?",
+      "allow_web": false,
+      "actual": "CORRECT",
+      "answer": "Sensor immersion depth, Documented value = 2.4 metres. [S1]",
+      "answer_status": "answered",
+      "web_status": "not_needed",
+      "counts": {
+        "retrieved_chunks": 2,
+        "local_items_used": 1,
+        "web_items_used": 0
+      },
+      "sources": [
+        {
+          "document_id": "37f6f77e-9316-46c5-b700-bdb47c3df3fc",
+          "filename": "north-pier.pdf",
+          "chunk_id": "13d1b618-8673-5580-8c60-6fc053593cfe",
+          "heading_path": [
+            "Operating settings"
+          ],
+          "workspace_id": "81872548-7cbb-4695-9a82-10bb5a41f9a1",
+          "type": "pdf",
+          "text": "Sensor immersion depth, Documented value = 2.4 metres.",
+          "page_numbers": [
+            1
+          ],
+          "page_number": 1,
+          "id": "S1"
+        }
+      ],
+      "scores": [
+        {
+          "chunk_id": "13d1b618-8673-5580-8c60-6fc053593cfe",
+          "rrf_score": 0.8333333333333333,
+          "score": 0.92,
+          "reason": "Controlled expected-fact match"
+        },
+        {
+          "chunk_id": "b5f13a52-fe93-5ca1-9487-5caee4a55771",
+          "rrf_score": 0.8333333333333333,
+          "score": 0.1,
+          "reason": "Controlled expected-fact match"
+        }
+      ],
+      "retrieval": {
+        "branches": {
+          "dense": [
+            "13d1b618-8673-5580-8c60-6fc053593cfe",
+            "b5f13a52-fe93-5ca1-9487-5caee4a55771"
+          ],
+          "bm25": [
+            "b5f13a52-fe93-5ca1-9487-5caee4a55771",
+            "13d1b618-8673-5580-8c60-6fc053593cfe"
+          ]
+        },
+        "fused": [
+          "13d1b618-8673-5580-8c60-6fc053593cfe",
+          "b5f13a52-fe93-5ca1-9487-5caee4a55771"
+        ]
+      }
+    },
+    {
+      "number": 5,
+      "expected": "CORRECT",
+      "question": "How many days are there between calibrations at North Pier?",
+      "allow_web": false,
+      "actual": "CORRECT",
+      "answer": "Calibration cycle, Documented value = 45 days\nIntake schematic. [S1]",
+      "answer_status": "answered",
+      "web_status": "not_needed",
+      "counts": {
+        "retrieved_chunks": 2,
+        "local_items_used": 1,
+        "web_items_used": 0
+      },
+      "sources": [
+        {
+          "document_id": "37f6f77e-9316-46c5-b700-bdb47c3df3fc",
+          "filename": "north-pier.pdf",
+          "chunk_id": "13d1b618-8673-5580-8c60-6fc053593cfe",
+          "heading_path": [
+            "Operating settings"
+          ],
+          "workspace_id": "81872548-7cbb-4695-9a82-10bb5a41f9a1",
+          "type": "pdf",
+          "text": "Calibration cycle, Documented value = 45 days\nIntake schematic.",
+          "page_numbers": [
+            1
+          ],
+          "page_number": 1,
+          "id": "S1"
+        }
+      ],
+      "scores": [
+        {
+          "chunk_id": "13d1b618-8673-5580-8c60-6fc053593cfe",
+          "rrf_score": 0.8333333333333333,
+          "score": 0.92,
+          "reason": "Controlled expected-fact match"
+        },
+        {
+          "chunk_id": "b5f13a52-fe93-5ca1-9487-5caee4a55771",
+          "rrf_score": 0.8333333333333333,
+          "score": 0.1,
+          "reason": "Controlled expected-fact match"
+        }
+      ],
+      "retrieval": {
+        "branches": {
+          "dense": [
+            "13d1b618-8673-5580-8c60-6fc053593cfe",
+            "b5f13a52-fe93-5ca1-9487-5caee4a55771"
+          ],
+          "bm25": [
+            "b5f13a52-fe93-5ca1-9487-5caee4a55771",
+            "13d1b618-8673-5580-8c60-6fc053593cfe"
+          ]
+        },
+        "fused": [
+          "13d1b618-8673-5580-8c60-6fc053593cfe",
+          "b5f13a52-fe93-5ca1-9487-5caee4a55771"
+        ]
+      }
+    },
+    {
+      "number": 6,
+      "expected": "AMBIGUOUS",
+      "question": "Give the service identifiers for both North Pier and South Marsh. What are their differences?",
+      "allow_web": true,
+      "actual": "AMBIGUOUS",
+      "answer": "Its service identifier is NP-417. [S1] Fixture: external comparison or reference information. [S2]",
+      "answer_status": "answered",
+      "web_status": "used",
+      "counts": {
+        "retrieved_chunks": 2,
+        "local_items_used": 1,
+        "web_items_used": 1
+      },
+      "sources": [
+        {
+          "document_id": "37f6f77e-9316-46c5-b700-bdb47c3df3fc",
+          "filename": "north-pier.pdf",
+          "chunk_id": "b5f13a52-fe93-5ca1-9487-5caee4a55771",
+          "heading_path": [
+            "North Pier field station"
+          ],
+          "workspace_id": "81872548-7cbb-4695-9a82-10bb5a41f9a1",
+          "type": "pdf",
+          "text": "Its service identifier is NP-417.",
+          "page_numbers": [
+            1
+          ],
+          "page_number": 1,
+          "id": "S1"
+        },
+        {
+          "type": "web",
+          "url": "https://example.org/fixture",
+          "title": "Synthetic external reference",
+          "text": "Fixture: external comparison or reference information.",
+          "id": "S2"
+        }
+      ],
+      "scores": [
+        {
+          "chunk_id": "b5f13a52-fe93-5ca1-9487-5caee4a55771",
+          "rrf_score": 1.0,
+          "score": 0.5,
+          "reason": "Controlled expected-fact match"
+        },
+        {
+          "chunk_id": "13d1b618-8673-5580-8c60-6fc053593cfe",
+          "rrf_score": 0.6666666666666666,
+          "score": 0.1,
+          "reason": "Controlled expected-fact match"
+        }
+      ],
+      "retrieval": {
+        "branches": {
+          "dense": [
+            "b5f13a52-fe93-5ca1-9487-5caee4a55771",
+            "13d1b618-8673-5580-8c60-6fc053593cfe"
+          ],
+          "bm25": [
+            "b5f13a52-fe93-5ca1-9487-5caee4a55771",
+            "13d1b618-8673-5580-8c60-6fc053593cfe"
+          ]
+        },
+        "fused": [
+          "b5f13a52-fe93-5ca1-9487-5caee4a55771",
+          "13d1b618-8673-5580-8c60-6fc053593cfe"
+        ]
+      }
+    },
+    {
+      "number": 7,
+      "expected": "AMBIGUOUS",
+      "question": "Compare North Pier's sampling interval with South Marsh's sampling interval.",
+      "allow_web": true,
+      "actual": "AMBIGUOUS",
+      "answer": "Sampling interval, Documented value = 9 minutes. [S1] Fixture: external comparison or reference information. [S2]",
+      "answer_status": "answered",
+      "web_status": "used",
+      "counts": {
+        "retrieved_chunks": 2,
+        "local_items_used": 1,
+        "web_items_used": 1
+      },
+      "sources": [
+        {
+          "document_id": "37f6f77e-9316-46c5-b700-bdb47c3df3fc",
+          "filename": "north-pier.pdf",
+          "chunk_id": "13d1b618-8673-5580-8c60-6fc053593cfe",
+          "heading_path": [
+            "Operating settings"
+          ],
+          "workspace_id": "81872548-7cbb-4695-9a82-10bb5a41f9a1",
+          "type": "pdf",
+          "text": "Sampling interval, Documented value = 9 minutes.",
+          "page_numbers": [
+            1
+          ],
+          "page_number": 1,
+          "id": "S1"
+        },
+        {
+          "type": "web",
+          "url": "https://example.org/fixture",
+          "title": "Synthetic external reference",
+          "text": "Fixture: external comparison or reference information.",
+          "id": "S2"
+        }
+      ],
+      "scores": [
+        {
+          "chunk_id": "13d1b618-8673-5580-8c60-6fc053593cfe",
+          "rrf_score": 1.0,
+          "score": 0.5,
+          "reason": "Controlled expected-fact match"
+        },
+        {
+          "chunk_id": "b5f13a52-fe93-5ca1-9487-5caee4a55771",
+          "rrf_score": 0.6666666666666666,
+          "score": 0.1,
+          "reason": "Controlled expected-fact match"
+        }
+      ],
+      "retrieval": {
+        "branches": {
+          "dense": [
+            "13d1b618-8673-5580-8c60-6fc053593cfe",
+            "b5f13a52-fe93-5ca1-9487-5caee4a55771"
+          ],
+          "bm25": [
+            "13d1b618-8673-5580-8c60-6fc053593cfe",
+            "b5f13a52-fe93-5ca1-9487-5caee4a55771"
+          ]
+        },
+        "fused": [
+          "13d1b618-8673-5580-8c60-6fc053593cfe",
+          "b5f13a52-fe93-5ca1-9487-5caee4a55771"
+        ]
+      }
+    },
+    {
+      "number": 8,
+      "expected": "AMBIGUOUS",
+      "question": "Compare battery endurance at North Pier and South Marsh. How many hours apart are they?",
+      "allow_web": true,
+      "actual": "AMBIGUOUS",
+      "answer": "Battery reserve, Documented value = 18 hours. [S1] Fixture: external comparison or reference information. [S2]",
+      "answer_status": "answered",
+      "web_status": "used",
+      "counts": {
+        "retrieved_chunks": 2,
+        "local_items_used": 1,
+        "web_items_used": 1
+      },
+      "sources": [
+        {
+          "document_id": "37f6f77e-9316-46c5-b700-bdb47c3df3fc",
+          "filename": "north-pier.pdf",
+          "chunk_id": "13d1b618-8673-5580-8c60-6fc053593cfe",
+          "heading_path": [
+            "Operating settings"
+          ],
+          "workspace_id": "81872548-7cbb-4695-9a82-10bb5a41f9a1",
+          "type": "pdf",
+          "text": "Battery reserve, Documented value = 18 hours.",
+          "page_numbers": [
+            1
+          ],
+          "page_number": 1,
+          "id": "S1"
+        },
+        {
+          "type": "web",
+          "url": "https://example.org/fixture",
+          "title": "Synthetic external reference",
+          "text": "Fixture: external comparison or reference information.",
+          "id": "S2"
+        }
+      ],
+      "scores": [
+        {
+          "chunk_id": "13d1b618-8673-5580-8c60-6fc053593cfe",
+          "rrf_score": 0.8333333333333333,
+          "score": 0.5,
+          "reason": "Controlled expected-fact match"
+        },
+        {
+          "chunk_id": "b5f13a52-fe93-5ca1-9487-5caee4a55771",
+          "rrf_score": 0.8333333333333333,
+          "score": 0.1,
+          "reason": "Controlled expected-fact match"
+        }
+      ],
+      "retrieval": {
+        "branches": {
+          "dense": [
+            "13d1b618-8673-5580-8c60-6fc053593cfe",
+            "b5f13a52-fe93-5ca1-9487-5caee4a55771"
+          ],
+          "bm25": [
+            "b5f13a52-fe93-5ca1-9487-5caee4a55771",
+            "13d1b618-8673-5580-8c60-6fc053593cfe"
+          ]
+        },
+        "fused": [
+          "13d1b618-8673-5580-8c60-6fc053593cfe",
+          "b5f13a52-fe93-5ca1-9487-5caee4a55771"
+        ]
+      }
+    },
+    {
+      "number": 9,
+      "expected": "AMBIGUOUS",
+      "question": "Compare the sensor immersion depths at North Pier and South Marsh. Which is deeper?",
+      "allow_web": true,
+      "actual": "AMBIGUOUS",
+      "answer": "Sensor immersion depth, Documented value = 2.4 metres. [S1] Fixture: external comparison or reference information. [S2]",
+      "answer_status": "answered",
+      "web_status": "used",
+      "counts": {
+        "retrieved_chunks": 2,
+        "local_items_used": 1,
+        "web_items_used": 1
+      },
+      "sources": [
+        {
+          "document_id": "37f6f77e-9316-46c5-b700-bdb47c3df3fc",
+          "filename": "north-pier.pdf",
+          "chunk_id": "13d1b618-8673-5580-8c60-6fc053593cfe",
+          "heading_path": [
+            "Operating settings"
+          ],
+          "workspace_id": "81872548-7cbb-4695-9a82-10bb5a41f9a1",
+          "type": "pdf",
+          "text": "Sensor immersion depth, Documented value = 2.4 metres.",
+          "page_numbers": [
+            1
+          ],
+          "page_number": 1,
+          "id": "S1"
+        },
+        {
+          "type": "web",
+          "url": "https://example.org/fixture",
+          "title": "Synthetic external reference",
+          "text": "Fixture: external comparison or reference information.",
+          "id": "S2"
+        }
+      ],
+      "scores": [
+        {
+          "chunk_id": "13d1b618-8673-5580-8c60-6fc053593cfe",
+          "rrf_score": 0.8333333333333333,
+          "score": 0.5,
+          "reason": "Controlled expected-fact match"
+        },
+        {
+          "chunk_id": "b5f13a52-fe93-5ca1-9487-5caee4a55771",
+          "rrf_score": 0.8333333333333333,
+          "score": 0.1,
+          "reason": "Controlled expected-fact match"
+        }
+      ],
+      "retrieval": {
+        "branches": {
+          "dense": [
+            "13d1b618-8673-5580-8c60-6fc053593cfe",
+            "b5f13a52-fe93-5ca1-9487-5caee4a55771"
+          ],
+          "bm25": [
+            "b5f13a52-fe93-5ca1-9487-5caee4a55771",
+            "13d1b618-8673-5580-8c60-6fc053593cfe"
+          ]
+        },
+        "fused": [
+          "13d1b618-8673-5580-8c60-6fc053593cfe",
+          "b5f13a52-fe93-5ca1-9487-5caee4a55771"
+        ]
+      }
+    },
+    {
+      "number": 10,
+      "expected": "AMBIGUOUS",
+      "question": "Give the calibration cycles at both North Pier and South Marsh and explain which is longer.",
+      "allow_web": true,
+      "actual": "AMBIGUOUS",
+      "answer": "Calibration cycle, Documented value = 45 days\nIntake schematic. [S1] Fixture: external comparison or reference information. [S2]",
+      "answer_status": "answered",
+      "web_status": "used",
+      "counts": {
+        "retrieved_chunks": 2,
+        "local_items_used": 1,
+        "web_items_used": 1
+      },
+      "sources": [
+        {
+          "document_id": "37f6f77e-9316-46c5-b700-bdb47c3df3fc",
+          "filename": "north-pier.pdf",
+          "chunk_id": "13d1b618-8673-5580-8c60-6fc053593cfe",
+          "heading_path": [
+            "Operating settings"
+          ],
+          "workspace_id": "81872548-7cbb-4695-9a82-10bb5a41f9a1",
+          "type": "pdf",
+          "text": "Calibration cycle, Documented value = 45 days\nIntake schematic.",
+          "page_numbers": [
+            1
+          ],
+          "page_number": 1,
+          "id": "S1"
+        },
+        {
+          "type": "web",
+          "url": "https://example.org/fixture",
+          "title": "Synthetic external reference",
+          "text": "Fixture: external comparison or reference information.",
+          "id": "S2"
+        }
+      ],
+      "scores": [
+        {
+          "chunk_id": "13d1b618-8673-5580-8c60-6fc053593cfe",
+          "rrf_score": 0.8333333333333333,
+          "score": 0.5,
+          "reason": "Controlled expected-fact match"
+        },
+        {
+          "chunk_id": "b5f13a52-fe93-5ca1-9487-5caee4a55771",
+          "rrf_score": 0.8333333333333333,
+          "score": 0.1,
+          "reason": "Controlled expected-fact match"
+        }
+      ],
+      "retrieval": {
+        "branches": {
+          "dense": [
+            "13d1b618-8673-5580-8c60-6fc053593cfe",
+            "b5f13a52-fe93-5ca1-9487-5caee4a55771"
+          ],
+          "bm25": [
+            "b5f13a52-fe93-5ca1-9487-5caee4a55771",
+            "13d1b618-8673-5580-8c60-6fc053593cfe"
+          ]
+        },
+        "fused": [
+          "13d1b618-8673-5580-8c60-6fc053593cfe",
+          "b5f13a52-fe93-5ca1-9487-5caee4a55771"
+        ]
+      }
+    },
+    {
+      "number": 11,
+      "expected": "INCORRECT",
+      "question": "Who painted The Starry Night?",
+      "allow_web": true,
+      "actual": "INCORRECT",
+      "answer": "Fixture: external comparison or reference information. [S1]",
+      "answer_status": "answered",
+      "web_status": "used",
+      "counts": {
+        "retrieved_chunks": 2,
+        "local_items_used": 0,
+        "web_items_used": 1
+      },
+      "sources": [
+        {
+          "type": "web",
+          "url": "https://example.org/fixture",
+          "title": "Synthetic external reference",
+          "text": "Fixture: external comparison or reference information.",
+          "id": "S1"
+        }
+      ],
+      "scores": [
+        {
+          "chunk_id": "b5f13a52-fe93-5ca1-9487-5caee4a55771",
+          "rrf_score": 0.8333333333333333,
+          "score": 0.1,
+          "reason": "Controlled expected-fact match"
+        },
+        {
+          "chunk_id": "13d1b618-8673-5580-8c60-6fc053593cfe",
+          "rrf_score": 0.8333333333333333,
+          "score": 0.1,
+          "reason": "Controlled expected-fact match"
+        }
+      ],
+      "retrieval": {
+        "branches": {
+          "dense": [
+            "b5f13a52-fe93-5ca1-9487-5caee4a55771",
+            "13d1b618-8673-5580-8c60-6fc053593cfe"
+          ],
+          "bm25": [
+            "13d1b618-8673-5580-8c60-6fc053593cfe",
+            "b5f13a52-fe93-5ca1-9487-5caee4a55771"
+          ]
+        },
+        "fused": [
+          "b5f13a52-fe93-5ca1-9487-5caee4a55771",
+          "13d1b618-8673-5580-8c60-6fc053593cfe"
+        ]
+      }
+    },
+    {
+      "number": 12,
+      "expected": "INCORRECT",
+      "question": "What is the capital city of Iceland?",
+      "allow_web": false,
+      "actual": "INCORRECT",
+      "answer": "I don't know based on the available evidence.",
+      "answer_status": "insufficient_evidence",
+      "web_status": "disabled",
+      "counts": {
+        "retrieved_chunks": 2,
+        "local_items_used": 0,
+        "web_items_used": 0
+      },
+      "sources": [],
+      "scores": [
+        {
+          "chunk_id": "b5f13a52-fe93-5ca1-9487-5caee4a55771",
+          "rrf_score": 1.0,
+          "score": 0.1,
+          "reason": "Controlled expected-fact match"
+        },
+        {
+          "chunk_id": "13d1b618-8673-5580-8c60-6fc053593cfe",
+          "rrf_score": 0.6666666666666666,
+          "score": 0.1,
+          "reason": "Controlled expected-fact match"
+        }
+      ],
+      "retrieval": {
+        "branches": {
+          "dense": [
+            "b5f13a52-fe93-5ca1-9487-5caee4a55771",
+            "13d1b618-8673-5580-8c60-6fc053593cfe"
+          ],
+          "bm25": [
+            "b5f13a52-fe93-5ca1-9487-5caee4a55771",
+            "13d1b618-8673-5580-8c60-6fc053593cfe"
+          ]
+        },
+        "fused": [
+          "b5f13a52-fe93-5ca1-9487-5caee4a55771",
+          "13d1b618-8673-5580-8c60-6fc053593cfe"
+        ]
+      }
+    },
+    {
+      "number": 13,
+      "expected": "INCORRECT",
+      "question": "What is the chemical symbol for tungsten?",
+      "allow_web": false,
+      "actual": "INCORRECT",
+      "answer": "I don't know based on the available evidence.",
+      "answer_status": "insufficient_evidence",
+      "web_status": "disabled",
+      "counts": {
+        "retrieved_chunks": 2,
+        "local_items_used": 0,
+        "web_items_used": 0
+      },
+      "sources": [],
+      "scores": [
+        {
+          "chunk_id": "13d1b618-8673-5580-8c60-6fc053593cfe",
+          "rrf_score": 0.8333333333333333,
+          "score": 0.1,
+          "reason": "Controlled expected-fact match"
+        },
+        {
+          "chunk_id": "b5f13a52-fe93-5ca1-9487-5caee4a55771",
+          "rrf_score": 0.8333333333333333,
+          "score": 0.1,
+          "reason": "Controlled expected-fact match"
+        }
+      ],
+      "retrieval": {
+        "branches": {
+          "dense": [
+            "13d1b618-8673-5580-8c60-6fc053593cfe",
+            "b5f13a52-fe93-5ca1-9487-5caee4a55771"
+          ],
+          "bm25": [
+            "b5f13a52-fe93-5ca1-9487-5caee4a55771",
+            "13d1b618-8673-5580-8c60-6fc053593cfe"
+          ]
+        },
+        "fused": [
+          "13d1b618-8673-5580-8c60-6fc053593cfe",
+          "b5f13a52-fe93-5ca1-9487-5caee4a55771"
+        ]
+      }
+    },
+    {
+      "number": 14,
+      "expected": "INCORRECT",
+      "question": "Who wrote the novel Middlemarch?",
+      "allow_web": false,
+      "actual": "INCORRECT",
+      "answer": "I don't know based on the available evidence.",
+      "answer_status": "insufficient_evidence",
+      "web_status": "disabled",
+      "counts": {
+        "retrieved_chunks": 2,
+        "local_items_used": 0,
+        "web_items_used": 0
+      },
+      "sources": [],
+      "scores": [
+        {
+          "chunk_id": "b5f13a52-fe93-5ca1-9487-5caee4a55771",
+          "rrf_score": 0.8333333333333333,
+          "score": 0.1,
+          "reason": "Controlled expected-fact match"
+        },
+        {
+          "chunk_id": "13d1b618-8673-5580-8c60-6fc053593cfe",
+          "rrf_score": 0.8333333333333333,
+          "score": 0.1,
+          "reason": "Controlled expected-fact match"
+        }
+      ],
+      "retrieval": {
+        "branches": {
+          "dense": [
+            "b5f13a52-fe93-5ca1-9487-5caee4a55771",
+            "13d1b618-8673-5580-8c60-6fc053593cfe"
+          ],
+          "bm25": [
+            "13d1b618-8673-5580-8c60-6fc053593cfe",
+            "b5f13a52-fe93-5ca1-9487-5caee4a55771"
+          ]
+        },
+        "fused": [
+          "b5f13a52-fe93-5ca1-9487-5caee4a55771",
+          "13d1b618-8673-5580-8c60-6fc053593cfe"
+        ]
+      }
+    },
+    {
+      "number": 15,
+      "expected": "INCORRECT",
+      "question": "What is the largest moon of Saturn?",
+      "allow_web": false,
+      "actual": "INCORRECT",
+      "answer": "I don't know based on the available evidence.",
+      "answer_status": "insufficient_evidence",
+      "web_status": "disabled",
+      "counts": {
+        "retrieved_chunks": 2,
+        "local_items_used": 0,
+        "web_items_used": 0
+      },
+      "sources": [],
+      "scores": [
+        {
+          "chunk_id": "13d1b618-8673-5580-8c60-6fc053593cfe",
+          "rrf_score": 0.8333333333333333,
+          "score": 0.1,
+          "reason": "Controlled expected-fact match"
+        },
+        {
+          "chunk_id": "b5f13a52-fe93-5ca1-9487-5caee4a55771",
+          "rrf_score": 0.8333333333333333,
+          "score": 0.1,
+          "reason": "Controlled expected-fact match"
+        }
+      ],
+      "retrieval": {
+        "branches": {
+          "dense": [
+            "13d1b618-8673-5580-8c60-6fc053593cfe",
+            "b5f13a52-fe93-5ca1-9487-5caee4a55771"
+          ],
+          "bm25": [
+            "b5f13a52-fe93-5ca1-9487-5caee4a55771",
+            "13d1b618-8673-5580-8c60-6fc053593cfe"
+          ]
+        },
+        "fused": [
+          "13d1b618-8673-5580-8c60-6fc053593cfe",
+          "b5f13a52-fe93-5ca1-9487-5caee4a55771"
+        ]
+      }
+    }
+  ],
+  "distribution": {
+    "CORRECT": 5,
+    "AMBIGUOUS": 5,
+    "INCORRECT": 5
+  }
+}
