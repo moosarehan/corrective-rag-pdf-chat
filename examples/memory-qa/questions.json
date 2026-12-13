@@ -1,0 +1,77 @@
+[
+  [
+    "CORRECT",
+    "What service identifier is assigned to the North Pier field station?",
+    "NP-417"
+  ],
+  [
+    "CORRECT",
+    "How frequently does North Pier take a temperature sample?",
+    "9 minutes"
+  ],
+  [
+    "CORRECT",
+    "How long can the North Pier battery reserve last?",
+    "18 hours"
+  ],
+  [
+    "CORRECT",
+    "At what depth is its sensor immersed?",
+    "2.4"
+  ],
+  [
+    "CORRECT",
+    "How many days are there between calibrations at North Pier?",
+    "45 days"
+  ],
+  [
+    "AMBIGUOUS",
+    "Give the service identifiers for both North Pier and South Marsh. What are their differences?",
+    "NP-417"
+  ],
+  [
+    "AMBIGUOUS",
+    "Compare North Pier's sampling interval with South Marsh's sampling interval.",
+    "9 minutes"
+  ],
+  [
+    "AMBIGUOUS",
+    "Compare battery endurance at North Pier and South Marsh. How many hours apart are they?",
+    "18 hours"
+  ],
+  [
+    "AMBIGUOUS",
+    "Compare the sensor immersion depths at North Pier and South Marsh. Which is deeper?",
+    "2.4"
+  ],
+  [
+    "AMBIGUOUS",
+    "Give the calibration cycles at both North Pier and South Marsh and explain which is longer.",
+    "45 days"
+  ],
+  [
+    "INCORRECT",
+    "Who painted The Starry Night?",
+    ""
+  ],
+  [
+    "INCORRECT",
+    "What is the capital city of Iceland?",
+    ""
+  ],
+  [
+    "INCORRECT",
+    "What is the chemical symbol for tungsten?",
+    ""
+  ],
+  [
+    "INCORRECT",
+    "Who wrote the novel Middlemarch?",
+    ""
+  ],
+  [
+    "INCORRECT",
+    "What is the largest moon of Saturn?",
+    ""
+  ]
+]
